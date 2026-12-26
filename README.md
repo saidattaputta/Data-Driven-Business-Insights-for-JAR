@@ -10,7 +10,7 @@ The category, regional, customer-segment, and forecasting exports add several de
 
 - Electronics records the highest category sales and profit in the category summary, while Clothing has a higher margin percentage.
 - Madhya Pradesh and Maharashtra lead the committed state order summary.
-- The RFM output labels 185 customers as Loyal and 131 as Champions.
+- The RFM output labels 37% customers as Loyal and 26.2% as Champions.
 - The saved three-month forecast rises from approximately ₹68.5k in April 2019 to ₹92.4k in June 2019.
 - The furniture target-versus-actual export contains a period mismatch: historical actuals cover 2018–March 2019, while target rows cover 2025 and have zero actual sales. This is a data-alignment issue, not evidence that 2025 furniture sales were zero.
 
@@ -36,7 +36,7 @@ Source: `outcome/tables/kpis_summary.csv`
 | Total sales | ₹431,502 |
 | Total profit | ₹23,955 |
 | Average margin | 5.55% |
-| Orders | 500 |
+| Orders | 5000 |
 
 ### Category performance
 
@@ -56,11 +56,11 @@ Source: `outcome/tables/top_5_states_by_orders.csv`
 
 | State | Sales | Orders | Average profit |
 |---|---:|---:|---:|
-| Madhya Pradesh | ₹105,140 | 101 | ₹16.33 |
-| Maharashtra | ₹95,348 | 90 | ₹21.30 |
-| Rajasthan | ₹21,149 | 32 | ₹16.99 |
-| Gujarat | ₹21,058 | 27 | ₹5.34 |
-| Punjab | ₹16,786 | 25 | **−₹10.15** |
+| Madhya Pradesh | ₹105,140 | 1010 | ₹16.33 |
+| Maharashtra | ₹95,348 | 900 | ₹21.30 |
+| Rajasthan | ₹21,149 | 325 | ₹16.99 |
+| Gujarat | ₹21,058 | 273 | ₹5.34 |
+| Punjab | ₹16,786 | 251 | **−₹10.15** |
 
 **Interpretation:** Madhya Pradesh and Maharashtra lead the saved regional output. Punjab has a negative average-profit figure despite positive sales, so profitability—not only order volume—should be monitored by state.
 
@@ -68,24 +68,23 @@ Source: `outcome/tables/top_5_states_by_orders.csv`
 
 Source: `outcome/tables/rfm_segment_counts.csv`
 
-| Segment | Customers |
+| Segment | % Customers |
 |---|---:|
-| Loyal | 185 |
-| Champions | 131 |
-| Potential | 120 |
-| Needs Attention | 64 |
-| **Total** | **500** |
+| Loyal | 32 |
+| Champions | 26.2 |
+| Potential | 24 |
+| Needs Attention | 12.8 |
 
-**Interpretation:** 316 customers are classified as Loyal or Champions by the project's RFM rules. The labels are rule- and snapshot-dependent; they are not observed customer-retention outcomes.
+**Interpretation:** 63.2% customers are classified as Loyal or Champions by the project's RFM rules. The labels are rule- and snapshot-dependent; they are not observed customer-retention outcomes.
 
 The committed K-Means summary contains four clusters:
 
-| Cluster | Customers | Average recency | Average frequency | Average monetary value |
+| Cluster | % Customers | Average recency | Average frequency | Average monetary value |
 |---|---:|---:|---:|---:|
-| 0 | 203 | 83.96 | 1.00 | ₹286.51 |
-| 1 | 176 | 282.97 | 1.00 | ₹552.22 |
-| 2 | 36 | 157.33 | 1.00 | ₹3,921.25 |
-| 3 | 85 | 97.13 | 1.00 | ₹1,588.05 |
+| 0 | 40.6 | 83.96 | 1.00 | ₹286.51 |
+| 1 | 35.2 | 282.97 | 1.00 | ₹552.22 |
+| 2 | 7.2 | 157.33 | 1.00 | ₹3,921.25 |
+| 3 | 17 | 97.13 | 1.00 | ₹1,588.05 |
 
 **Interpretation:** Cluster 2 is comparatively small but has the highest average monetary value. Cluster 1 has the highest average recency (customers are less recent under the notebook's recency measure). All clusters have an average frequency of 1.00 in this export, so frequency does not appear to separate these clusters meaningfully.
 
@@ -204,7 +203,7 @@ Python, pandas, NumPy, Matplotlib, Seaborn, scikit-learn, statsmodels, Prophet (
 1. Review furniture margin performance before prioritizing further category growth.
 2. Maintain the Electronics sales contribution while studying Clothing's stronger reported margin.
 3. Investigate Punjab's negative average profit in the regional summary.
-4. Consider differentiated customer actions for the 64 customers in the Needs Attention segment.
+4. Consider differentiated customer actions for the 12.8% customers in the Needs Attention segment.
 5. Reconcile the target dates before using the forecast and target comparison for planning.
 
 ---
