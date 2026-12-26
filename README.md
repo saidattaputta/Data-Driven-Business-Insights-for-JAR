@@ -4,7 +4,7 @@ A retail analytics case study built from order, order-detail, and sales-target w
 
 ## Executive Summary
 
-The committed KPI export reports **₹431,502 in sales**, **₹23,955 in profit**, an **average margin of 5.55%**, and **500 orders**.
+The committed KPI export reports **₹431,502 in sales**, **₹23,955 in profit**, an **average margin of 5.55%**, and **5000 orders**.
 
 The category, regional, customer-segment, and forecasting exports add several decision-oriented findings:
 
